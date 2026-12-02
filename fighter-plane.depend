@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1796228550 source:c:\users\sams\onedrive - vu.edu.bd\desktop\computer\fighter-plane\main.cpp
+	<GL/glut.h>
+	<vector>
+	<cmath>
+	<cstdlib>
+	<ctime>
+	<string>
+	<cstdio>
+
+1763279916 c:\users\sams\downloads\compressed\freeglut-mingw-3.8.0\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1763279916 c:\users\sams\downloads\compressed\freeglut-mingw-3.8.0\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
